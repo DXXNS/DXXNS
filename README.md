@@ -10,10 +10,8 @@
 [Content Warning Cheat](https://github.com/DXXNS/Content-Warning-Cheat) · [dnSpy](https://github.com/dnSpy/dnSpy/releases/) · [MelonLoader](https://github.com/LavaGang/MelonLoader/releases/) 
 
 ### Socials
- · [Discord Server](https://discord.gg/aaX9DHXJyd)
-
-
-### Tools
+[Discord Server](https://discord.gg/aaX9DHXJyd)
+[Instagram](https://www.instagram.com/snxxd.d/)
 
 ---
 
