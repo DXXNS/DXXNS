@@ -14,7 +14,7 @@
 ## Direct Downloads
 
 * [Ventoy 1.1.17 — Windows](https://sf-eu-introserv-3.dl.sourceforge.net/project/ventoy/v1.1.17/ventoy-1.1.17-windows.zip?viasf=1&fid=50b46f9b2e0283b2&e=1788175236&st=BasclpT77zzihL0kXXesmQ)
-* [Windows 10 ISO — German (Soon)](#)
+
 
 ---
 
